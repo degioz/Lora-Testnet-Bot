@@ -27,7 +27,7 @@ Runs every 24 hours — performs faucet claim, token approve, and open position 
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/lora-testnet-bot.git
+git clone https://github.com/degioz/lora-testnet-bot.git
 cd lora-testnet-bot
 pip install -r requirements.txt
 ```
